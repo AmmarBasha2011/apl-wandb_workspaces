@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة wandb_workspaces للغة APL
 
 مكتبة wandb_workspaces للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wandb_workspaces`.
